@@ -174,6 +174,6 @@ IEPL专线❤️
 ## 友情链接：
 
 ### ①更多专业稳定机场VPN推荐：https://github.com/029danio/fly
-👉👉👉  TG福利搜索：https://t.me/soso?start=a_1638135106 电报神器，搜啥有啥。 ［聊天框发送要搜的关键词，就可以了］
+👉👉👉  TG福利搜索：https://t.me/kuai?start=a_R3AX81 电报神器，搜啥有啥。 ［聊天框发送要搜的关键词，就可以了］
 
 
