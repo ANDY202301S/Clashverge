@@ -230,7 +230,7 @@ GaCloud 和 WgetCloud 是什么关系？—同一家，GaCloud 是改名前的�
 
 ### ⑤🏆 2026最稳机场推荐榜单（实测不吹版）https://jichangvpn.top/?p=32
 
-👉👉👉 😍【超级好用】 TG福利搜索机器人：https://t.me/jisou?start=a_1638135106 电报神器，搜啥有啥。 ［发送要搜的关键词，就可以了］
+👉👉👉 😍【超级好用】 TG福利搜索机器人：https://t.me/soso?start=a_1638135106 电报神器，搜啥有啥。 ［发送要搜的关键词，就可以了］
 
 
 
